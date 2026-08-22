@@ -15,7 +15,7 @@
       <main class="content">
         <section class="budget">
           <h3 class="budget__title">Presupuesto</h3>
-          <input type="number" class="budget__input" />
+          <input type="number" class="budget__input" min="0" />
           <button class="button budget__set-btn" type="button">Asignar</button>
         </section>
         <section class="stats stats_general">
@@ -118,7 +118,7 @@
         </section>
       </main>
       <footer class="footer">
-        <p class="footer__copyright">2025 &copy; Gastos</p>
+        <p class="footer__copyright">2026 &copy; Gastos</p>
       </footer>
     </div>
     <div class="modal" id="add-expense-modal">
@@ -148,6 +148,8 @@
               placeholder="Agregar importe"
               type="number"
               step="any"
+              min="0"
+              required
             />
           </label>
           <div class="modal__buttons">
@@ -161,5 +163,8 @@
         </form>
       </div>
     </div>
+    <script src="./scripts/calculations.js"></script>
+    <script src="./scripts/handle-html.js"></script>
+    <script src="./scripts/index.js"></script>
   </body>
 </html>
